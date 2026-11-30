@@ -54,9 +54,7 @@ The next set of books will contain my personal research journals formatted as ac
 
     Legends of Quantum Optics
 
-    Operator Theory & RKHS (Reproducing Kernel Hilbert Space) (Active Research Field)
-
-    Quantum Number Theory (Active Research Field)
+    Operator Theory & RKHS (Reproducing Kernel Hilbert Space) (My Active Research Field)
 
 P.S. I apologize if there isn't much astrophysics and cosmology included—it isn't my primary domain, though I will connect those ideas wherever I can in the discussions. Thank you.
 
